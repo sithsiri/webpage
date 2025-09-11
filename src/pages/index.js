@@ -19,13 +19,13 @@ export default function Home() {
         </h1>
 
         <p className={styles.description}>
-          Hi! I'm Sithindu, a junior studying computer science and machine learning at SMU. I like making cool stuff and you can find some of it here!
+          I'm Sithindu. I'm currently busy getting my masters in CS at UTD. I like making cool stuff and you can find some of it here!
         </p>
 
         <div className={styles.grid}>
           <Link href="/projects" className={styles.card}>
             <h3>Projects &rarr;</h3>
-            <p>See some of the allegedly "cool" stuff mentioned above</p>
+            <p>See some of the allegedly cool stuff mentioned above</p>
           </Link>
 
           <div className={styles.card}>
@@ -38,7 +38,7 @@ export default function Home() {
             className={styles.card}
           >
             <h3>GitHub &rarr;</h3>
-            <p>See my GitHub. I know that contribution graph is important</p>
+            <p>See my GitHub page.</p>
           </a>
 
           <a
@@ -47,14 +47,14 @@ export default function Home() {
           >
             <h3>LinkedIn &rarr;</h3>
             <p>
-              Also see my LinkedIn. You know, I have always wondered why the i is capitalized
+              Also see my LinkedIn. You know, I have always wondered why the i is capitalized...
             </p>
           </a>
         </div>
       </main>
 
       <footer>
-        beans beans beans
+        This is likely the bottom of the page. You have some options here; you could scroll back up to the top, or maybe even read this text again. I'm sure there are other options I have not yet considered.
       </footer>
 
       <style jsx>{`

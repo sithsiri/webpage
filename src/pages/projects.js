@@ -23,6 +23,11 @@ export default function Projects() {
                 </p>
 
                 <div className={styles.grid}>
+                    <a href="https://github.com/sithsiri/IoT-Button" className={styles.card}>
+                        <h3>Build an IoT Button &rarr;</h3>
+                        <p>A framework for beginners to gain experience with electronics, ESP32-based microcontrollers, and the Internet of Things.</p>
+                    </a>
+
                     <a href="https://sithindu.com/games/numbers/" className={styles.card}>
                         <h3>Numbers &rarr;</h3>
                         <p>A fun little game where you have to do math faster than your friends. Play now!</p>
@@ -31,7 +36,7 @@ export default function Projects() {
                     <a href="https://sithsiri.github.io/romajify/" className={styles.card}>
                         <h3>Romajify &rarr;</h3>
                         <p>
-                            A page I made a long time ago to convert hiragana and katakana to romaji without having to use a full translation service. Written entirely in HTML5
+                            A page I made a long time ago to convert hiragana and katakana to romaji without having to use a full translation service. Written in HTML5
                         </p>
                     </a>
 
@@ -54,7 +59,7 @@ export default function Projects() {
 
                     <a href="https://github.com/sithsiri/webpage" className={styles.card}>
                         <h3>sithsiri/webpage &rarr;</h3>
-                        <p>This website was written in Next.js so that I could polish up my React and JSX</p>
+                        <p>This website was written in Next.js so that I could practice React and JSX</p>
                     </a>
                 </div>
             </main>
