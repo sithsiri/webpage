@@ -23,6 +23,12 @@ export default function Projects() {
                 </p>
 
                 <div className={styles.grid}>
+
+                    <Link href="/nqueens" className={styles.card}>
+                        <h3>n-Queens Solution Demos &rarr;</h3>
+                        <p>A collection of examples and visualizations of textbook solutions for the infamous n-Queens problem.</p>
+                    </Link>
+
                     <a href="https://github.com/sithsiri/IoT-Button" className={styles.card}>
                         <h3>Build an IoT Button &rarr;</h3>
                         <p>A framework for beginners to gain experience with electronics, ESP32-based microcontrollers, and the Internet of Things.</p>

@@ -3,14 +3,17 @@
   "scripts": {
     "build": "next build",
     "dev": "next dev",
-    "start": "next start"
+    "start": "next start",
+    "deploy": "npm run build && npx wrangler deploy",
+    "preview": "npm run build && npx wrangler dev"
   },
   "dependencies": {
+    "@lichess-org/chessground": "^9.6.0",
     "next": "latest",
     "react": "18.2.0",
     "react-dom": "18.2.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   }
 }

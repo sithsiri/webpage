@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sithindu-webpage",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "sithindu.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.sithindu.com",
+      "custom_domain": true
+    }
+  ]
+}
